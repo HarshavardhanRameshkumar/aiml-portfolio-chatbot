@@ -1,0 +1,9 @@
+{
+  "intents": [
+    {"tag": "greeting", "patterns": ["hi", "hello", "hey", "good morning"], "responses": ["Hello!", "Hi there! How can I help?"]},
+    {"tag": "goodbye", "patterns": ["bye", "see you", "goodbye"], "responses": ["Goodbye!", "See you later."]},
+    {"tag": "thanks", "patterns": ["thanks", "thank you", "thx"], "responses": ["You're welcome!", "No problem."]},
+    {"tag": "hours", "patterns": ["what are your hours", "when are you open", "opening hours"], "responses": ["We are open 9am-6pm Monday to Friday."]},
+    {"tag": "fallback", "patterns": [], "responses": ["Sorry, I didn't understand that. Can you rephrase?"]}
+  ]
+}
